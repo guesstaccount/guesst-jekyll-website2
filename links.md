@@ -27,6 +27,8 @@ hide_nav: false
 basically just a linktr.ee but i made it myself cause im a 
 nerd.
 
+{% include service-logos.html %}
+
 <div markdown="0">
 {% for link in site.data.links %}
   {% if link.url contains "youtube" %}
@@ -63,6 +65,8 @@ nerd.
   </a>
 {% endfor %}
 </div>
+
+{% include bit-widget.html %}
 
 <br>
 <br>
