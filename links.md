@@ -66,11 +66,3 @@ hide_nav: false
 {% include bit-widget.html %}
 
 <br>
-<br>
-<br>
-
-<center><div class="titleLogo">{% include logo.html %}</div></center>
-
-<br>
-<br>
-<br>
