@@ -24,9 +24,6 @@ hide_nav: false
 }
 </style>
 
-basically just a linktr.ee but i made it myself cause im a 
-nerd.
-
 {% include service-logos.html %}
 
 <div markdown="0">
